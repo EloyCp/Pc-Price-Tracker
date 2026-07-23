@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local tool config
+.claude/
+
+# macOS system files
+.DS_Store
+
+# Streamlit local config
+.streamlit/secrets.toml
+
+# Note: prices.db is intentionally NOT ignored.
+# It is committed so anyone cloning the repo has sample data
+# and can see the dashboard working right away.
