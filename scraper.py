@@ -1,6 +1,9 @@
 from bs4 import BeautifulSoup
 import requests
 
+print("STATUS CODE:", response.status_code)
+print("TITULO:", BeautifulSoup(response.content, "html.parser").title.string)
+
 def get_price(url):
     response = requests.get(url)
     soup = BeautifulSoup(response.content, "html.parser") 
